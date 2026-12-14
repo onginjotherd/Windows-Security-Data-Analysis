@@ -52,4 +52,5 @@ The complete cleaned dataset is larger than the GitHub upload limit and is there
 The project demonstrates how data cleaning techniques improve the consistency, reliability, and usability of Windows Security event log data.
 
 8. Author
+
    Emmanuel Ochieng – Data Analysis Project, 2026
